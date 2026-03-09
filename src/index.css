@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+body
+{
+    --tw-bg-opacity:1;
+    background-color: rgb(195, 190, 219);
+}
+
+*
+{
+    font-family: Poppins;
+}
